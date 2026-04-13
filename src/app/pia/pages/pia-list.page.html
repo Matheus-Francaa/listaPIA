@@ -1,0 +1,12 @@
+<div class="br-container-lg">
+    <h1 class="title">Pessoas de Interesse Antifraude (PIA)</h1>
+    <p class="subtitle">
+        Gerencie e monitore registros de pessoas de interesse no sistema antifraude.
+    </p>
+
+    <app-pia-filtros (filtrar)="onFiltrar($event)"></app-pia-filtros>
+
+    <app-pia-tabela [dados]="registros"></app-pia-tabela>
+
+    <app-pia-paginacao></app-pia-paginacao>
+</div>

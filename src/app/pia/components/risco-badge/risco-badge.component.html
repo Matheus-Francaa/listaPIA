@@ -1,0 +1,7 @@
+<span class="br-tag" [ngClass]="{
+    'danger': risco === 'ALTO',
+    'warning': risco === 'MEDIO',
+    'success': risco === 'BAIXO'
+  }">
+    {{ risco }}
+</span>
